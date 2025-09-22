@@ -1,6 +1,6 @@
 // src/pages/ProductsPage.tsx
 
-import React, { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { ProductCard } from '../components/ProductCard'; // Importando o card
 import type { Product } from '../types'; // Importando seu tipo
 
