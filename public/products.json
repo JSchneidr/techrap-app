@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Placa de Vídeo RTX 4080 16GB",
+    "category": "Componente",
+    "price": 7999.90,
+    "imageUrl": "/images/product1.png",
+    "description": "Desempenho de última geração para os jogos mais exigentes. Com a arquitetura Ada Lovelace, DLSS 3 e Ray Tracing, a RTX 4080 oferece uma experiência visual sem precedentes em 4K."
+  },
+  {
+    "id": 2,
+    "name": "Monitor Gamer UltraWide 34 Curve",
+    "category": "Periférico",
+    "price": 2899.99,
+    "imageUrl": "/images/product2.png",
+    "description": "Mergulhe de cabeça em seus jogos e aumente sua produtividade. A tela curva ultrawide de 34 polegadas com alta taxa de atualização proporciona um campo de visão expansivo e movimentos fluidos."
+  },
+  {
+    "id": 3,
+    "name": "SSD NVMe 2TB Gen4",
+    "category": "Armazenamento",
+    "price": 999.50,
+    "imageUrl": "/images/product3.png",
+    "description": "Diga adeus às telas de carregamento. Com velocidades de leitura e escrita ultrarrápidas, este SSD NVMe Gen4 acelera seu sistema, jogos e aplicativos de forma impressionante."
+  },
+  {
+    "id": 4,
+    "name": "Teclado Mecânico RGB Switch Blue",
+    "category": "Periférico",
+    "price": 450.00,
+    "imageUrl": "/images/product4.png",
+    "description": "Precisão, velocidade e estilo. Sinta a resposta tátil dos switches Blue a cada clique, personalize a iluminação RGB e domine a competição com um teclado feito para durar."
+  },
+  {
+    "id": 5,
+    "name": "Processador Intel Core i7-13700K",
+    "category": "Componente",
+    "price": 2890.00,
+    "imageUrl": "/images/product5.png",
+    "description": "O cérebro que sua máquina precisa para performance extrema. Ideal para jogos em alta performance, streaming e multitarefa pesada sem engasgos."
+  },
+  {
+    "id": 6,
+    "name": "Mouse Gamer Logitech G Pro Wireless",
+    "category": "Periférico",
+    "price": 550.00,
+    "imageUrl": "/images/product6.png",
+    "description": "Liberdade sem fios com a precisão de um profissional. Leve, ergonômico e com o sensor HERO, este mouse oferece a resposta instantânea que você precisa para vencer."
+  },
+  {
+    "id": 7,
+    "name": "PC Gamer 'Órion' - RTX 4060, 32GB RAM",
+    "category": "Computador",
+    "price": 9850.00,
+    "imageUrl": "/images/product7.png",
+    "description": "Uma máquina de batalha pronta para o futuro. O PC Órion vem montado e testado para rodar os últimos lançamentos com Ray Tracing e altas taxas de FPS."
+  },
+  {
+    "id": 8,
+    "name": "Memória RAM 32GB (2x16GB) DDR5 6000MHz",
+    "category": "Componente",
+    "price": 950.00,
+    "imageUrl": "/images/product8.png",
+    "description": "Velocidade e capacidade para a nova geração. Otimize seu sistema para jogos e aplicações pesadas com este kit de memória DDR5 de alta frequência."
+  },
+  {
+    "id": 9,
+    "name": "Headset Gamer Sem Fio HyperX Cloud Flight",
+    "category": "Periférico",
+    "price": 620.00,
+    "imageUrl": "/images/product9.png",
+    "description": "Ouça cada detalhe e comunique-se com clareza. Com longa duração de bateria e conforto excepcional, este headset sem fio é perfeito para longas sessões de jogo."
+  },
+  {
+    "id": 10,
+    "name": "Placa-Mãe Z790 Aorus Elite AX",
+    "category": "Componente",
+    "price": 2100.00,
+    "imageUrl": "/images/product10.png",
+    "description": "A base sólida para a sua build de alta performance. Com suporte para processadores Intel de 13ª geração, DDR5 e Wi-Fi 6E, esta placa-mãe oferece estabilidade e conectividade."
+  },
+  {
+    "id": 11,
+    "name": "Gabinete Gamer Mid Tower com 4 Fans",
+    "category": "Acessório",
+    "price": 499.90,
+    "imageUrl": "/images/product11.png",
+    "description": "Estilo e refrigeração para seus componentes. Painel de vidro temperado, excelente fluxo de ar com fans RGB inclusos e espaço de sobra para sua montagem."
+  },
+  {
+    "id": 12,
+    "name": "Water Cooler 360mm RGB",
+    "category": "Componente",
+    "price": 750.00,
+    "imageUrl": "/images/product12.png",
+    "description": "Mantenha seu processador em temperaturas ideais mesmo sob carga máxima. Performance de refrigeração líquida com um visual incrível e iluminação RGB customizável."
+  },
+  {
+    "id": 13,
+    "name": "PC Workstation 'Titan' - i9, 64GB RAM",
+    "category": "Computador",
+    "price": 18990.00,
+    "imageUrl": "/images/product13.png",
+    "description": "Potência bruta para profissionais. Projetado para renderização 3D, edição de vídeo em 8K e as mais pesadas cargas de trabalho, o Titan é a ferramenta definitiva para criadores."
+  },
+  {
+    "id": 14,
+    "name": "Mousepad Gamer Extra Grande 900x400mm",
+    "category": "Acessório",
+    "price": 120.00,
+    "imageUrl": "/images/product14.png",
+    "description": "Espaço de sobra para movimentos amplos e precisos. Superfície de tecido otimizada para sensores ópticos e a laser, com base de borracha antiderrapante."
+  },
+  {
+    "id": 15,
+    "name": "Cadeira Gamer Ergonômica Pro",
+    "category": "Acessório",
+    "price": 1350.00,
+    "imageUrl": "/images/product15.png",
+    "description": "Conforto e postura para maratonas de jogos ou trabalho. Com ajustes de altura, inclinação e apoios de braço, esta cadeira foi projetada para o seu bem-estar."
+  },
+  {
+    "id": 16,
+    "name": "HD Externo Seagate 4TB USB 3.0",
+    "category": "Armazenamento",
+    "price": 650.00,
+    "imageUrl": "/images/product16.png",
+    "description": "Leve sua biblioteca de jogos e arquivos para onde for. Grande capacidade de armazenamento com a velocidade e confiabilidade da conexão USB 3.0."
+  }
+]
